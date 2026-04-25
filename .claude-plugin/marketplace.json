@@ -1,0 +1,431 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "cascade-content-creation-misc-2",
+  "owner": {
+    "name": "Josh Weaver",
+    "email": "joshua.r.weaver@gmail.com"
+  },
+  "metadata": {
+    "description": "content_creation — misc (part 2)",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "mineru98-notebooklm-skills",
+      "source": {
+        "source": "github",
+        "repo": "Mineru98/notebooklm-skills"
+      },
+      "description": "Research automation plugin orchestrating deep research, source discovery, and presentation slide generation using NotebookLM.",
+      "category": "content_creation",
+      "tags": [
+        "research-automation",
+        "content-generation",
+        "research",
+        "automation",
+        "notebooklm",
+        "presentations"
+      ]
+    },
+    {
+      "name": "levineam-qmd-skill",
+      "source": {
+        "source": "github",
+        "repo": "levineam/qmd-skill"
+      },
+      "description": "Skill for working with Quarto markdown documents. Supports scientific writing, dynamic document generation, and multi-format publishing.",
+      "category": "content_creation",
+      "tags": [
+        "documentation",
+        "markdown",
+        "publishing",
+        "quarto",
+        "documents",
+        "scientific-writing"
+      ]
+    },
+    {
+      "name": "aaron-he-zhu-seo-geo-claude-skills-1",
+      "source": {
+        "source": "github",
+        "repo": "aaron-he-zhu/seo-geo-claude-skills"
+      },
+      "description": "Generates SEO-optimized content with keyword integration and structure guidance. Ideal for nonprofits creating web content that ranks and converts.",
+      "category": "content_creation",
+      "tags": [
+        "content-generation",
+        "seo-focused",
+        "writing-assistance",
+        "content-writing",
+        "seo",
+        "copywriting",
+        "keyword-optimization",
+        "content-creation"
+      ]
+    },
+    {
+      "name": "hyperlink-academy-leaflet",
+      "source": {
+        "source": "github",
+        "repo": "hyperlink-academy/leafle"
+      },
+      "description": "Skill for drafting design documents and specifications with research-informed questioning. Enhances product requirement documentation through structured analysis.",
+      "category": "content_creation",
+      "tags": [
+        "product-strategy",
+        "spec-writing",
+        "design-thinking",
+        "specification",
+        "design-doc",
+        "product-management",
+        "research",
+        "documentation"
+      ]
+    },
+    {
+      "name": "junaid18183-novel-architect-skills",
+      "source": {
+        "source": "github",
+        "repo": "junaid18183/novel-architect-skills"
+      },
+      "description": "Skill for designing and structuring narrative content and story frameworks. Useful for writers planning plot architecture and character development.",
+      "category": "content_creation",
+      "tags": [
+        "content-creation",
+        "writing-tools",
+        "creative",
+        "writing",
+        "storytelling",
+        "narrative",
+        "structure",
+        "architecture"
+      ]
+    },
+    {
+      "name": "rightcapitalhq-chinese-style-guide",
+      "source": {
+        "source": "github",
+        "repo": "RightCapitalHQ/chinese-style-guide"
+      },
+      "description": "Standards for writing and formatting Chinese and Chinese-English mixed content. Reference for consistent terminology, grammar, and layout in technical and creative writing.",
+      "category": "content_creation",
+      "tags": [
+        "style-guide",
+        "localization",
+        "writing",
+        "chinese",
+        "formatting"
+      ]
+    },
+    {
+      "name": "aperepel-textual-tui-skill",
+      "source": {
+        "source": "github",
+        "repo": "aperepel/textual-tui-skill"
+      },
+      "description": "Marketplace for Textual terminal UI development skills, enabling rich text-based interface creation with Claude Code.",
+      "category": "content_creation",
+      "tags": [
+        "ui-development",
+        "terminal",
+        "textual",
+        "tui",
+        "terminal-ui"
+      ]
+    },
+    {
+      "name": "frames-engineering-skills-3",
+      "source": {
+        "source": "github",
+        "repo": "frames-engineering/skills"
+      },
+      "description": "Skills for advanced text manipulation, semantic analysis, and vocabulary-driven automation in Claude agents.",
+      "category": "content_creation",
+      "tags": [
+        "nlp",
+        "text-analysis",
+        "semantic-processing",
+        "text",
+        "semantic",
+        "vocabulary",
+        "analysis",
+        "language"
+      ]
+    },
+    {
+      "name": "op7418-humanizer-zh",
+      "source": {
+        "source": "github",
+        "repo": "op7418/humanizer-zh"
+      },
+      "description": "Text processing tool for humanizing Chinese language content, improving readability and naturalness of generated text.",
+      "category": "content_creation",
+      "tags": [
+        "nlp",
+        "language-processing",
+        "text-refinement",
+        "chinese",
+        "humanizer",
+        "text",
+        "language"
+      ]
+    },
+    {
+      "name": "djliden-devrel-claude-code-plugin",
+      "source": {
+        "source": "github",
+        "repo": "djliden/devrel-claude-code-plugin"
+      },
+      "description": "Agentic skill for automatically generating developer tutorials and educational content.",
+      "category": "content_creation",
+      "tags": [
+        "content-generation",
+        "tutorial-builder",
+        "documentation",
+        "tutorial",
+        "generation",
+        "content",
+        "education"
+      ]
+    },
+    {
+      "name": "imalsogreg-vibelearning",
+      "source": {
+        "source": "github",
+        "repo": "imalsogreg/vibelearnin"
+      },
+      "description": "Claude slash command for creating an AI tutor that adapts to learning styles and provides personalized instruction.",
+      "category": "content_creation",
+      "tags": [
+        "education",
+        "tutoring",
+        "personalization",
+        "tutor",
+        "learning",
+        "ai-instructor",
+        "slash-command"
+      ]
+    },
+    {
+      "name": "bencium-bencium-claude-code-design-skill",
+      "source": {
+        "source": "github",
+        "repo": "bencium/bencium-claude-code-design-skill"
+      },
+      "description": "Claude Code skill for generating design concepts and wireframes with focus on innovative user experience patterns.",
+      "category": "content_creation",
+      "tags": [
+        "design",
+        "ux-ui",
+        "creative",
+        "ux",
+        "wireframes",
+        "prototypes",
+        "innovation"
+      ]
+    },
+    {
+      "name": "jimmylv-bibigpt-skill",
+      "source": {
+        "source": "github",
+        "repo": "jimmylv/bibigpt-skill"
+      },
+      "description": "Skill for transcribing and analyzing video content from various platforms with AI insights.",
+      "category": "content_creation",
+      "tags": [
+        "video-processing",
+        "content-analysis",
+        "video",
+        "transcription",
+        "analysis",
+        "content",
+        "gpt"
+      ]
+    },
+    {
+      "name": "op7418-youtube-clipper-skill",
+      "source": {
+        "source": "github",
+        "repo": "op7418/youtube-clipper-skill"
+      },
+      "description": "AI skill for automatically extracting, editing, and generating short video clips from YouTube content with customizable timestamps and formats.",
+      "category": "content_creation",
+      "tags": [
+        "video-editing",
+        "content-creation",
+        "youtube-integration",
+        "youtube",
+        "video",
+        "clipping",
+        "editing",
+        "content creation"
+      ]
+    },
+    {
+      "name": "digitalsamba-claude-code-video-toolkit",
+      "source": {
+        "source": "github",
+        "repo": "digitalsamba/claude-code-video-toolk"
+      },
+      "description": "Claude skill for video processing and manipulation using FFmpeg, enabling transcoding, editing, and format conversion tasks.",
+      "category": "content_creation",
+      "tags": [
+        "video-processing",
+        "media-tools",
+        "automation",
+        "video",
+        "ffmpeg",
+        "media-processing",
+        "transcoding"
+      ]
+    },
+    {
+      "name": "pexoai-pexo-skills-2",
+      "source": {
+        "source": "github",
+        "repo": "pexoai/pexo-skills"
+      },
+      "description": "AI-powered video creation and editing suite for generating, editing, and producing professional video content.",
+      "category": "content_creation",
+      "tags": [
+        "video-generation",
+        "content-creation",
+        "media-production",
+        "video",
+        "creation",
+        "editing",
+        "production",
+        "studio"
+      ]
+    },
+    {
+      "name": "mebusw-awesome-jackyshen-skills",
+      "source": {
+        "source": "github",
+        "repo": "mebusw/awesome-jackyshen-skills"
+      },
+      "description": "Generates short-form video scripts for social media content. Designed for content creators and marketers producing platform-specific videos.",
+      "category": "content_creation",
+      "tags": [
+        "content-generation",
+        "video-scripting",
+        "video",
+        "script",
+        "content",
+        "short-form",
+        "social-media"
+      ]
+    },
+    {
+      "name": "vickyhan924-self-media-script",
+      "source": {
+        "source": "github",
+        "repo": "vickyhan924/self-media-scrip"
+      },
+      "description": "Self-media script skill for generating viral content strategies and scripts optimized for Douyin (TikTok China) engagement.",
+      "category": "content_creation",
+      "tags": [
+        "content-strategy",
+        "social-media",
+        "douyin",
+        "tiktok",
+        "viral-content",
+        "script-generation"
+      ]
+    },
+    {
+      "name": "devmartinese-awwwards-animations-skill",
+      "source": {
+        "source": "github",
+        "repo": "devmartinese/awwwards-animations-skill"
+      },
+      "description": "Skills for creating award-winning web animations and interactive effects with design best practices.",
+      "category": "content_creation",
+      "tags": [
+        "web-design",
+        "animation",
+        "interactive-design",
+        "animations",
+        "web design",
+        "interactive",
+        "awwwards",
+        "effects"
+      ]
+    },
+    {
+      "name": "wang1212-storytelling-web",
+      "source": {
+        "source": "github",
+        "repo": "wang1212/storytelling-web"
+      },
+      "description": "Transform text content into stunning, animation-rich, interactive web pages with exploratory visual design.",
+      "category": "content_creation",
+      "tags": [
+        "web-creation",
+        "animation-design",
+        "content-visualization",
+        "web-design",
+        "animation",
+        "storytelling",
+        "visualization",
+        "interactive"
+      ]
+    },
+    {
+      "name": "aventerica89-bricks-builder-agent",
+      "source": {
+        "source": "github",
+        "repo": "Aventerica89/bricks-builder-agen"
+      },
+      "description": "AI agent that generates Bricks Builder JSON configuration from design mockups and screenshots. Automates website builder setup from visual designs.",
+      "category": "content_creation",
+      "tags": [
+        "website-builder",
+        "design-automation",
+        "code-generation",
+        "bricks",
+        "builder",
+        "json",
+        "design",
+        "automation"
+      ]
+    },
+    {
+      "name": "humanizerai-agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "humanizerai/agent-skills"
+      },
+      "description": "Agent skills focused on content humanization, tone adjustment, and natural language enhancement for more engaging communication.",
+      "category": "content_creation",
+      "tags": [
+        "content-optimization",
+        "nlp",
+        "writing-enhancement",
+        "humanize",
+        "content",
+        "tone",
+        "writing"
+      ]
+    },
+    {
+      "name": "az9713-ai-co-writing-claude-skills",
+      "source": {
+        "source": "github",
+        "repo": "az9713/ai-co-writing-claude-skills"
+      },
+      "description": "Analyzes writing samples to create comprehensive voice DNA profiles for consistent AI-assisted writing. Ideal for capturing unique writing voice for content systems.",
+      "category": "content_creation",
+      "tags": [
+        "writing-analysis",
+        "voice-capture",
+        "content-style",
+        "voice",
+        "writing",
+        "dna",
+        "style",
+        "consistency"
+      ]
+    }
+  ]
+}
